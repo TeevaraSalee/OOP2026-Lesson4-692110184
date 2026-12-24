@@ -1,7 +1,11 @@
+package com.campus.shop.app;
+
+import com.campus.shop.model.Date; // import แค่ Date ของเรา
+
 // Lab 3 - Task 4: move this file to src/com/campus/shop/app/
 public class StoreReport {
     String storeName;
-    Date saleDay;                        // OUR Date
+    Date saleDay;                        // Date ของเรา
     static int reportsPrinted = 0;
 
     StoreReport(String storeName, Date saleDay) {
@@ -19,7 +23,7 @@ public class StoreReport {
     }
 
     long printedAtMillis() {
-        return new java.util.Date().getTime();   // Java's Date, full name
+        return new java.util.Date().getTime();   // Date ของ Java เขียนชื่อเต็ม ห้าม import
     }
 
     static int getReportsPrinted() {
